@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#2563EB</color>
+    <color name="primaryDark">#1E40AF</color>
+    <color name="accent">#10B981</color>
+    <color name="background">#F3F4F6</color>
+    <color name="colorOutline">#CCCCCC</color>
+    <color name="primaryColor">#5E60CE</color>
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="onSurfaceColor">#000000</color>
+    <color name="bg_sales_premium">#2C5364</color>
+    <color name="bg_users_premium">#2A5298</color>
+</resources>

@@ -1,0 +1,20 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Vendora" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <item name="colorOutline">@color/colorOutline</item>
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorOnSurface">@color/onSurfaceColor</item>
+        <item name="colorSurface">@color/surfaceColor</item>
+    </style>
+
+    <style name="Theme.Vendora" parent="Base.Theme.Vendora" />
+
+    <style name="RoundedDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="cornerRadius">24dp</item>
+        <item name="android:background">@color/white</item>
+    </style>
+
+</resources>
